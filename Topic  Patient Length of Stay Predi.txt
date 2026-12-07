@@ -1,0 +1,18 @@
+Topic : Patient Length of Stay Prediction
+Project details:
+
+Domain: Healthcare
+Use case: Patient Length of Stay Prediction
+Platform: Google Colab (the code must run without errors)
+Final output: a Power BI dashboard fed from Google Sheets
+
+Task:
+Write complete, simple Python code that does the following:
+
+Data creation: Generate a synthetic dataset of 600 patients with these columns: age, bmi, emergency_admit (0/1), comorbidities (0-5), prev_admissions (0-4), heart_rate, glucose, surgery (0/1) and length_of_stay (in days). The length of stay should depend realistically on the other columns, with some random noise.
+Model training: Split the data 80/20 and train a RandomForestRegressor. Print the MAE (average error in days) and the R² score.
+Report tables: Build two tables:
+report: patient_id, all input columns, predicted_stay_days, stay_type (Short up to 3 days, Medium 4-7 days, Long 8+ days) and age_band (Under 40, 40-60, 60-75, Above 75)
+importance: factor and importance score from the model
+Google Sheets connection: Use gspread and Colab authentication to create or open a sheet named patient_los_dashboard_data with two worksheets (report, importance), upload both tables, and print the CSV export links for Power BI.
+
